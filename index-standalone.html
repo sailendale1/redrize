@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Grow on Social Media. Build Real Income. We help creators grow and help businesses get customers through influencer marketing.">
+    <meta name="keywords" content="influencer marketing, creator growth, social media marketing, brand deals, content creator, Instagram marketing, Marathi creators">
+    <meta name="author" content="redroze.media">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="redroze.media - Design Influencer Marketing">
+    <meta property="og:description" content="Grow on Social Media. Build Real Income. We help creators grow and help businesses get customers through influencer marketing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://redroze.media">
+    <meta property="og:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikJjEMzGdHzZKZcyXSnpLxMeGxVPEp5ir6p5LPdeNwaXyNt2RdoFJ5KJcf5ggfjf7jA7EUaZp_avLlwIemNy0RySsKcq2r0H9SFZWL6kszSnpK8XKwOhDmxmvolJs4xPqWVyt4e09cTugp8KCdP5RpRRJLrHUqQBtTupbnO9Vo1ZunyiQDfL0Xrqov2tbQ/s1536/ChatGPT%20Image%20Feb%206,%202026,%2004_31_36%20PM.png">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="redroze.media - Design Influencer Marketing">
+    <meta name="twitter:description" content="Grow on Social Media. Build Real Income.">
+    <meta name="twitter:image" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikJjEMzGdHzZKZcyXSnpLxMeGxVPEp5ir6p5LPdeNwaXyNt2RdoFJ5KJcf5ggfjf7jA7EUaZp_avLlwIemNy0RySsKcq2r0H9SFZWL6kszSnpK8XKwOhDmxmvolJs4xPqWVyt4e09cTugp8KCdP5RpRRJLrHUqQBtTupbnO9Vo1ZunyiQDfL0Xrqov2tbQ/s1536/ChatGPT%20Image%20Feb%206,%202026,%2004_31_36%20PM.png">
+    
+    <title>redroze.media - Design Influencer Marketing</title>
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles-standalone.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <button class="logo" onclick="scrollToTop()" aria-label="Go to homepage">
+                redroze.media
+            </button>
+            
+            <div class="nav-menu" id="navMenu">
+                <button class="nav-link" onclick="scrollToSection('creators')" aria-label="Navigate to Creators section">
+                    <span data-en="Creators" data-mr="Creators">Creators</span>
+                </button>
+                <button class="nav-link" onclick="scrollToSection('brands')" aria-label="Navigate to Brands section">
+                    <span data-en="Brands" data-mr="Brands">Brands</span>
+                </button>
+                <button class="nav-link" onclick="scrollToSection('services')" aria-label="Navigate to Services section">
+                    <span data-en="Services" data-mr="Services">Services</span>
+                </button>
+                <button class="nav-link" onclick="scrollToSection('why-us')" aria-label="Navigate to Why Us section">
+                    <span data-en="Why Us" data-mr="आम्हाला का निवडा">Why Us</span>
+                </button>
+                <button class="btn btn-primary nav-cta" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                    <span data-en="Book Free Call" data-mr="फ्री कॉल बुक करा">Book Free Call</span>
+                </button>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="language-toggle" id="languageToggle" aria-label="Toggle language">
+                    <span class="lang-en active">EN</span>
+                    <span class="separator">|</span>
+                    <span class="lang-mr">मराठी</span>
+                </button>
+                
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <i class="fas fa-sparkles"></i>
+                    <span>Trusted by 70+ Creators & Businesses</span>
+                </div>
+                
+                <h1 class="hero-title animate-slide-up">
+                    <span data-en="Grow on Social Media. Build Real Income." data-mr="सोशल मीडियावर वाढा. खरी कमाई तयार करा.">
+                        Grow on Social Media. Build Real Income.
+                    </span>
+                </h1>
+                
+                <p class="hero-subtitle animate-slide-up">
+                    <span data-en="We help creators grow and help businesses get customers through influencer marketing." data-mr="आम्ही creators ना वाढायला मदत करतो आणि businesses ला influencer marketing द्वारे ग्राहक मिळवून देतो.">
+                        We help creators grow and help businesses get customers through influencer marketing.
+                    </span>
+                </p>
+                
+                <div class="hero-ctas animate-slide-up">
+                    <button class="btn btn-primary btn-lg" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                        <i class="fas fa-chart-line"></i>
+                        <span data-en="Book Free Call" data-mr="फ्री कॉल बुक करा">Book Free Call</span>
+                    </button>
+                    <button class="btn btn-outline btn-lg" onclick="scrollToSection('what-we-do')">
+                        <span data-en="Learn More" data-mr="अधिक जाणून घ्या">Learn More</span>
+                    </button>
+                </div>
+                
+                <div class="hero-stats animate-fade-in">
+                    <div class="stat">
+                        <div class="stat-number">70+</div>
+                        <div class="stat-label" data-en="Clients" data-mr="Clients">Clients</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label" data-en="Campaigns" data-mr="Campaigns">Campaigns</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label" data-en="Brand Deals" data-mr="Brand Deals">Brand Deals</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image animate-fade-in">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikJjEMzGdHzZKZcyXSnpLxMeGxVPEp5ir6p5LPdeNwaXyNt2RdoFJ5KJcf5ggfjf7jA7EUaZp_avLlwIemNy0RySsKcq2r0H9SFZWL6kszSnpK8XKwOhDmxmvolJs4xPqWVyt4e09cTugp8KCdP5RpRRJLrHUqQBtTupbnO9Vo1ZunyiQDfL0Xrqov2tbQ/s1536/ChatGPT%20Image%20Feb%206,%202026,%2004_31_36%20PM.png" 
+                     alt="Content Creator" 
+                     loading="lazy">
+                <div class="hero-card">
+                    <div class="hero-card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="hero-card-content">
+                        <div class="hero-card-value">₹50L+</div>
+                        <div class="hero-card-label">Earned by Creators</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What We Do Section -->
+    <section class="section" id="what-we-do">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="What We Do" data-mr="आम्ही काय करतो">What We Do</h2>
+                <p class="section-subtitle" data-en="Helping creators and businesses succeed together" data-mr="Creators आणि businesses ला यशस्वी होण्यासाठी मदत">
+                    Helping creators and businesses succeed together
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon gradient-rose">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title" data-en="Influencer Marketing" data-mr="Influencer Marketing">Influencer Marketing</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i><span data-en="Right creators for your brand" data-mr="तुमच्या brand साठी योग्य creators">Right creators for your brand</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Honest promotions" data-mr="प्रामाणिक promotions">Honest promotions</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Full campaign support" data-mr="संपूर्ण campaign मदत">Full campaign support</span></li>
+                    </ul>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon gradient-orange">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title" data-en="Creator Growth Support" data-mr="Creator Growth Support">Creator Growth Support</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i><span data-en="Content guidance" data-mr="Content मार्गदर्शन">Content guidance</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Profile improvement" data-mr="Profile सुधारणा">Profile improvement</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Brand deal preparation" data-mr="Brand deal तयारी">Brand deal preparation</span></li>
+                    </ul>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon gradient-purple">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title" data-en="Business Growth from Social Media" data-mr="Social Media वरून Business वाढ">Business Growth from Social Media</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i><span data-en="Get customers from Instagram" data-mr="Instagram वरून ग्राहक मिळवा">Get customers from Instagram</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Build trust and visibility" data-mr="विश्वास आणि visibility वाढवा">Build trust and visibility</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Affordable marketing support" data-mr="परवडणारी marketing मदत">Affordable marketing support</span></li>
+                    </ul>
+                </div>
+                
+                <div class="service-card animate-on-scroll">
+                    <div class="service-icon gradient-blue">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3 class="service-title" data-en="Course & Digital Product Setup" data-mr="Course आणि Digital Product सेटअप">Course & Digital Product Setup</h3>
+                    <ul class="service-list">
+                        <li><i class="fas fa-check-circle"></i><span data-en="Help you create your course" data-mr="तुमचा course तयार करण्यात मदत">Help you create your course</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Selling system setup" data-mr="विक्री system सेटअप">Selling system setup</span></li>
+                        <li><i class="fas fa-check-circle"></i><span data-en="Simple launch guidance" data-mr="सोपा launch मार्गदर्शन">Simple launch guidance</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Creators Section -->
+    <section class="section section-gradient" id="creators">
+        <div class="container">
+            <div class="two-column">
+                <div class="column-content animate-on-scroll">
+                    <h2 class="section-title" data-en="For Creators" data-mr="Creators साठी">For Creators</h2>
+                    <p class="section-subtitle" data-en="Turn your passion into a sustainable income" data-mr="तुमच्या passion ला स्थिर उत्पन्नात बदला">
+                        Turn your passion into a sustainable income
+                    </p>
+                    
+                    <div class="info-card">
+                        <h3 class="info-card-title">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span data-en="We Help With" data-mr="आम्ही मदत करतो">We Help With</span>
+                        </h3>
+                        <div class="badge-grid">
+                            <div class="badge"><i class="fas fa-users"></i><span data-en="Brand collaborations" data-mr="Brand collaborations">Brand collaborations</span></div>
+                            <div class="badge"><i class="fas fa-dollar-sign"></i><span data-en="Paid promotions" data-mr="Paid promotions">Paid promotions</span></div>
+                            <div class="badge"><i class="fas fa-award"></i><span data-en="Affiliate income" data-mr="Affiliate उत्पन्न">Affiliate income</span></div>
+                            <div class="badge"><i class="fas fa-book-open"></i><span data-en="Course and workshop sales" data-mr="Course आणि workshop विक्री">Course and workshop sales</span></div>
+                            <div class="badge"><i class="fas fa-chart-line"></i><span data-en="Personal brand growth" data-mr="Personal brand वाढ">Personal brand growth</span></div>
+                            <div class="badge"><i class="fas fa-handshake"></i><span data-en="Long-term income support" data-mr="दीर्घकालीन उत्पन्न मदत">Long-term income support</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3 class="info-card-title" data-en="Creator Support" data-mr="Creator सपोर्ट">Creator Support</h3>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check-circle"></i><span data-en="Step-by-step guidance" data-mr="पायरी-पायरी मार्गदर्शन">Step-by-step guidance</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Zero to growth support" data-mr="Zero ते वाढ मदत">Zero to growth support</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Brand collaboration help" data-mr="Brand collaboration मदत">Brand collaboration help</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Long-term mentorship" data-mr="दीर्घकालीन mentorship">Long-term mentorship</span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button class="btn btn-primary" onclick="openLink('https://forms.gle/uGBAmGEN5gAjgCeU8')">
+                            <span data-en="Apply as Creator" data-mr="Creator म्हणून अर्ज करा">Apply as Creator</span>
+                            <i class="fas fa-external-link-alt"></i>
+                        </button>
+                        <button class="btn btn-outline" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                            <span data-en="Book Instant Call" data-mr="लगेच कॉल बुक करा">Book Instant Call</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="column-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2NpYWwlMjBtZWRpYSUyMGdyb3d0aCUyMGFuYWx5dGljcyUyMGRhc2hib2FyZHxlbnwxfHx8fDE3NzEwNzY4NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" 
+                         alt="Creator Success" 
+                         loading="lazy">
+                    <div class="floating-card">
+                        <div class="floating-card-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="floating-card-content">
+                            <div class="floating-card-value">₹2.5L</div>
+                            <div class="floating-card-label">Average Creator Earnings</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Brands Section -->
+    <section class="section" id="brands">
+        <div class="container">
+            <div class="two-column reverse">
+                <div class="column-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1080" 
+                         alt="Business Growth" 
+                         loading="lazy">
+                </div>
+                
+                <div class="column-content animate-on-scroll">
+                    <h2 class="section-title" data-en="For Brands & Businesses" data-mr="Brands आणि Businesses साठी">For Brands & Businesses</h2>
+                    <p class="section-subtitle" data-en="Reach your ideal customers through trusted creators" data-mr="विश्वासू creators द्वारे तुमच्या आदर्श ग्राहकांपर्यंत पोहोचा">
+                        Reach your ideal customers through trusted creators
+                    </p>
+                    
+                    <div class="info-card">
+                        <h3 class="info-card-title" data-en="We Help" data-mr="आम्ही मदत करतो">We Help</h3>
+                        <ul class="check-list">
+                            <li><i class="fas fa-check-circle"></i><span data-en="More customers" data-mr="अधिक ग्राहक">More customers</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Reach real people" data-mr="खऱ्या लोकांपर्यंत पोहोचा">Reach real people</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Build local trust" data-mr="स्थानिक विश्वास निर्माण करा">Build local trust</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Better ROI than ads" data-mr="Ads पेक्षा चांगला ROI">Better ROI than ads</span></li>
+                            <li><i class="fas fa-check-circle"></i><span data-en="Suitable for local and online businesses" data-mr="स्थानिक आणि ऑनलाइन businesses साठी योग्य">Suitable for local and online businesses</span></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button class="btn btn-primary" onclick="openLink('https://forms.gle/BrWadVCE4DWzgYkj8')">
+                            <span data-en="Work With Us" data-mr="आमच्याबरोबर काम करा">Work With Us</span>
+                        </button>
+                        <button class="btn btn-outline" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                            <span data-en="Inquiry / Call Booking" data-mr="चौकशी / कॉल बुकिंग">Inquiry / Call Booking</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-gray" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Our Services" data-mr="आमच्या सेवा">Our Services</h2>
+                <p class="section-subtitle" data-en="Complete influencer marketing solutions" data-mr="संपूर्ण influencer marketing समाधान">
+                    Complete influencer marketing solutions
+                </p>
+            </div>
+            
+            <div class="services-compact-grid">
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-rose">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Influencer campaign planning" data-mr="Influencer campaign योजना">Influencer campaign planning</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-orange">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Creator onboarding and verification" data-mr="Creator onboarding आणि सत्यापन">Creator onboarding and verification</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-purple">
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Instagram reel and story promotions" data-mr="Instagram reel आणि story promotions">Instagram reel and story promotions</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-blue">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Local influencer discovery" data-mr="स्थानिक influencer शोध">Local influencer discovery</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-teal">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Creator-brand matchmaking" data-mr="Creator-brand जुळवणी">Creator-brand matchmaking</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-yellow">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Campaign execution and reporting" data-mr="Campaign अंमलबजावणी आणि अहवाल">Campaign execution and reporting</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-pink">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Course funnel and selling system setup" data-mr="Course funnel आणि विक्री system सेटअप">Course funnel and selling system setup</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-violet">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Lead generation support" data-mr="Lead generation सपोर्ट">Lead generation support</h3>
+                </div>
+                
+                <div class="service-compact-card animate-on-scroll">
+                    <div class="service-compact-icon gradient-red">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="service-compact-title" data-en="Personal brand consulting" data-mr="Personal brand सल्लामसलत">Personal brand consulting</h3>
+                </div>
+            </div>
+            
+            <div class="cta-box animate-on-scroll">
+                <p class="cta-text">Want to discuss a custom solution for your business?</p>
+                <button class="btn btn-primary btn-lg" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                    <i class="fas fa-bolt"></i>
+                    <span>Book a Strategy Call</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="section section-gradient" id="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Why Choose Us" data-mr="आम्हाला का निवडा">Why Choose Us</h2>
+                <p class="section-subtitle" data-en="What makes us different" data-mr="आम्ही वेगळे काय आहोत">What makes us different</p>
+            </div>
+            
+            <div class="why-us-grid">
+                <div class="why-us-card animate-on-scroll">
+                    <div class="why-us-icon gradient-rose">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="why-us-title" data-en="We understand Marathi creators" data-mr="आम्ही मराठी creators समजतो">We understand Marathi creators</h3>
+                </div>
+                
+                <div class="why-us-card animate-on-scroll">
+                    <div class="why-us-icon gradient-blue">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="why-us-title" data-en="Simple communication, no confusion" data-mr="सोपा संवाद, गोंधळ नाही">Simple communication, no confusion</h3>
+                </div>
+                
+                <div class="why-us-card animate-on-scroll">
+                    <div class="why-us-icon gradient-purple">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="why-us-title" data-en="Transparent working style" data-mr="पारदर्शक कामकाज पद्धत">Transparent working style</h3>
+                </div>
+                
+                <div class="why-us-card animate-on-scroll">
+                    <div class="why-us-icon gradient-orange">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="why-us-title" data-en="Focus on real results" data-mr="खऱ्या परिणामांवर लक्ष">Focus on real results</h3>
+                </div>
+                
+                <div class="why-us-card animate-on-scroll">
+                    <div class="why-us-icon gradient-teal">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="why-us-title" data-en="Long-term partnership mindset" data-mr="दीर्घकालीन भागीदारी मानसिकता">Long-term partnership mindset</h3>
+                </div>
+                
+                <div class="why-us-card featured animate-on-scroll">
+                    <div class="featured-stat">70+</div>
+                    <h3 class="featured-title">Happy Clients</h3>
+                    <p class="featured-text">Creators, Founders, and Businesses trust us for genuine growth and support</p>
+                </div>
+            </div>
+            
+            <div class="stats-banner animate-on-scroll">
+                <div class="stat-item">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Support Available</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">₹50L+</div>
+                    <div class="stat-label">Creator Earnings</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">500+</div>
+                    <div class="stat-label">Brand Deals</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="How It Works" data-mr="हे कसे काम करते">How It Works</h2>
+                <p class="section-subtitle" data-en="Simple process, real results" data-mr="सोपी प्रक्रिया, खरे परिणाम">Simple process, real results</p>
+            </div>
+            
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">1</div>
+                    <div class="step-icon gradient-rose">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Free Call" data-mr="फ्री कॉल">Free Call</h3>
+                    <p class="step-desc" data-en="Book a free consultation call with us" data-mr="आमच्याबरोबर फ्री सल्लामसलत कॉल बुक करा">Book a free consultation call with us</p>
+                </div>
+                
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">2</div>
+                    <div class="step-icon gradient-orange">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Understand Your Goal" data-mr="तुमचे ध्येय समजून घ्या">Understand Your Goal</h3>
+                    <p class="step-desc" data-en="We listen and understand your needs" data-mr="आम्ही ऐकतो आणि तुमच्या गरजा समजतो">We listen and understand your needs</p>
+                </div>
+                
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">3</div>
+                    <div class="step-icon gradient-purple">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Plan & Execute" data-mr="योजना आणि अंमलबजावणी">Plan & Execute</h3>
+                    <p class="step-desc" data-en="Create and run your campaign" data-mr="तुमची campaign तयार आणि चालवा">Create and run your campaign</p>
+                </div>
+                
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">4</div>
+                    <div class="step-icon gradient-blue">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="step-title" data-en="Grow Together" data-mr="एकत्र वाढा">Grow Together</h3>
+                    <p class="step-desc" data-en="Track results and scale success" data-mr="परिणाम ट्रॅक करा आणि यश वाढवा">Track results and scale success</p>
+                </div>
+            </div>
+            
+            <div class="cta-banner animate-on-scroll">
+                <h3 class="cta-banner-title">Ready to Start Your Growth Journey?</h3>
+                <p class="cta-banner-text">Book a free consultation call and let's discuss how we can help you achieve your goals</p>
+                <button class="btn btn-white btn-lg" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                    <i class="fas fa-phone"></i>
+                    <span>Book Your Free Call Now</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-gray" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-en="Trusted by 70+ Creators & Businesses" data-mr="70+ Creators आणि Businesses द्वारे विश्वासार्ह">
+                    Trusted by 70+ Creators & Businesses
+                </h2>
+                <p class="section-subtitle" data-en="We have worked with over 70 creators, founders, and growing businesses across different niches." data-mr="आम्ही विविध niches मधील 70 पेक्षा जास्त creators, founders आणि वाढत्या businesses सोबत काम केले आहे.">
+                    We have worked with over 70 creators, founders, and growing businesses across different niches.
+                </p>
+            </div>
+            
+            <div class="testimonials-container">
+                <button class="carousel-btn prev" id="prevTestimonial" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="testimonials-slider" id="testimonialsSlider">
+                    <div class="testimonial-card active">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="redroze.media helped me get my first brand deal and understand content clearly." data-mr="redroze.media ने मला माझा पहिला brand deal मिळवून दिला आणि content स्पष्टपणे समजावून सांगितले.">
+                            redroze.media helped me get my first brand deal and understand content clearly.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">P</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Priya Deshmukh" data-mr="प्रिया देशमुख">Priya Deshmukh</div>
+                                <div class="author-role" data-en="Marathi Content Creator" data-mr="मराठी Content Creator">Marathi Content Creator</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Our business saw real customer inquiries through influencer marketing." data-mr="आमच्या व्यवसायाला influencer marketing द्वारे खऱ्या ग्राहकांच्या चौकशी मिळाल्या.">
+                            Our business saw real customer inquiries through influencer marketing.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">R</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Rajesh Patil" data-mr="राजेश पाटील">Rajesh Patil</div>
+                                <div class="author-role" data-en="Local Business Owner" data-mr="स्थानिक व्यवसाय मालक">Local Business Owner</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Very simple process, honest guidance, and good results." data-mr="अतिशय सोपी प्रक्रिया, प्रामाणिक मार्गदर्शन आणि चांगले परिणाम.">
+                            Very simple process, honest guidance, and good results.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">S</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Sneha Kulkarni" data-mr="स्नेहा कुलकर्णी">Sneha Kulkarni</div>
+                                <div class="author-role" data-en="Startup Founder" data-mr="Startup संस्थापक">Startup Founder</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Best support for Marathi creators who want to grow seriously." data-mr="गंभीरपणे वाढू इच्छिणाऱ्या मराठी creators साठी उत्तम सपोर्ट.">
+                            Best support for Marathi creators who want to grow seriously.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">A</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Amit Joshi" data-mr="अमित जोशी">Amit Joshi</div>
+                                <div class="author-role" data-en="Content Creator" data-mr="Content Creator">Content Creator</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="They really understand the local market and helped us connect with our audience." data-mr="ते खरोखरच स्थानिक बाजार समजतात आणि आम्हाला आमच्या प्रेक्षकांशी जोडण्यात मदत केली.">
+                            They really understand the local market and helped us connect with our audience.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">N</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Neha Shah" data-mr="नेहा शाह">Neha Shah</div>
+                                <div class="author-role" data-en="D2C Brand Owner" data-mr="D2C Brand मालक">D2C Brand Owner</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text" data-en="Finally found an agency that speaks our language and delivers results." data-mr="शेवटी एक agency सापडली जी आमची भाषा बोलते आणि परिणाम देते.">
+                            Finally found an agency that speaks our language and delivers results.
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">V</div>
+                            <div class="author-info">
+                                <div class="author-name" data-en="Vikram Shinde" data-mr="विक्रम शिंदे">Vikram Shinde</div>
+                                <div class="author-role" data-en="Creator & Entrepreneur" data-mr="Creator आणि उद्योजक">Creator & Entrepreneur</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn next" id="nextTestimonial" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="social-proof-banner animate-on-scroll">
+                <div class="proof-stat">
+                    <div class="proof-value">70+</div>
+                    <div class="proof-label">Happy Clients</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="proof-value">100+</div>
+                    <div class="proof-label">Successful Campaigns</div>
+                </div>
+                <div class="proof-stat">
+                    <div class="proof-value">₹50L+</div>
+                    <div class="proof-label">Creator Earnings</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3 class="footer-brand">redroze.media</h3>
+                    <p class="footer-tagline" data-en="We Help You Grow Using Social Media" data-mr="आम्ही तुम्हाला Social Media वापरून वाढण्यास मदत करतो">
+                        We Help You Grow Using Social Media
+                    </p>
+                    <button class="language-toggle footer-lang" id="footerLanguageToggle" aria-label="Toggle language">
+                        <span class="lang-en active">EN</span>
+                        <span class="separator">|</span>
+                        <span class="lang-mr">मराठी</span>
+                    </button>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><button onclick="scrollToSection('creators')">For Creators</button></li>
+                        <li><button onclick="scrollToSection('brands')">For Brands</button></li>
+                        <li><button onclick="scrollToSection('services')">Services</button></li>
+                        <li><button onclick="scrollToSection('why-us')">Why Choose Us</button></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> contact@redroze.media</li>
+                        <li><i class="fas fa-phone"></i> +91 XXXXX XXXXX</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Maharashtra, India</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title" data-en="Follow Us" data-mr="आम्हाला फॉलो करा">Follow Us</h4>
+                    <a href="https://www.instagram.com/redroze.media" target="_blank" rel="noopener noreferrer" class="social-button">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <button class="btn btn-primary footer-cta" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                        <span data-en="Book Free Call" data-mr="फ्री कॉल बुक करा">Book Free Call</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2026 redroze.media. All rights reserved.</p>
+                <button class="back-to-top" onclick="scrollToTop()" aria-label="Back to top">
+                    <span>Back to Top</span>
+                    <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+            
+            <div class="trust-badge">
+                <span class="badge-icon">🏆</span>
+                <span class="badge-text">Trusted by 70+ Creators & Businesses</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot">
+        <button class="chatbot-button" id="chatbotButton" aria-label="Open chatbot">
+            <i class="fas fa-comments"></i>
+            <span class="notification-dot"></span>
+        </button>
+        
+        <div class="chatbot-panel" id="chatbotPanel">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="chatbot-status">
+                        <h4 class="chatbot-name">redroze.media</h4>
+                        <p class="chatbot-online">Online • Ready to help</p>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="chatbotClose" aria-label="Close chatbot">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-body">
+                <div class="chatbot-message">
+                    <p>👋 Hello! Welcome to redroze.media. How can we help you today?</p>
+                </div>
+                
+                <div class="chatbot-options">
+                    <button class="chatbot-option" onclick="openLink('https://forms.gle/uGBAmGEN5gAjgCeU8')">
+                        <i class="fas fa-user"></i>
+                        <span data-en="I am a Creator" data-mr="मी एक Creator आहे">I am a Creator</span>
+                    </button>
+                    <button class="chatbot-option" onclick="openLink('https://forms.gle/BrWadVCE4DWzgYkj8')">
+                        <i class="fas fa-building"></i>
+                        <span data-en="I am a Business" data-mr="मी एक Business आहे">I am a Business</span>
+                    </button>
+                    <button class="chatbot-option" onclick="openLink('https://forms.gle/uGBAmGEN5gAjgCeU8')">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span data-en="How can I earn from Instagram?" data-mr="Instagram वरून मी कशी कमाई करू शकतो?">How can I earn from Instagram?</span>
+                    </button>
+                    <button class="chatbot-option" onclick="openLink('https://forms.gle/Gg48Er5tzNh6ngoU8')">
+                        <i class="fas fa-phone"></i>
+                        <span data-en="Book a Free Call" data-mr="फ्री कॉल बुक करा">Book a Free Call</span>
+                    </button>
+                </div>
+                
+                <div class="chatbot-contact">
+                    <p class="contact-label">Or reach us directly</p>
+                    <a href="https://www.instagram.com/redroze.media" target="_blank" rel="noopener noreferrer" class="instagram-button">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram DM</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter Popup (Optional) -->
+    <div class="newsletter-popup" id="newsletterPopup">
+        <div class="newsletter-content">
+            <button class="newsletter-close" id="newsletterClose" aria-label="Close newsletter">
+                <i class="fas fa-times"></i>
+            </button>
+            <h3>Stay Updated!</h3>
+            <p>Subscribe to get influencer marketing tips and updates</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script-standalone.js"></script>
+</body>
+</html>
