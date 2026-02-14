@@ -23,6 +23,7 @@
     --color-orange-600: #ea580c;
     --color-orange-700: #c2410c;
     
+    --color-pink-50: #fdf2f8;
     --color-pink-500: #ec4899;
     --color-pink-600: #db2777;
     
@@ -1717,9 +1718,6 @@ ul {
 .trust-badge {
     margin-top: 2rem;
     text-align: center;
-}
-
-.trust-badge {
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;

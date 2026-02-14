@@ -326,8 +326,18 @@ function handleNewsletterSubmit(e) {
     // Store subscription status
     localStorage.setItem('newsletterSubscribed', 'true');
     
-    // Show success message
-    alert('Thank you for subscribing! 🎉');
+    // Show success message using announce for accessibility
+    announce('Thank you for subscribing!');
+    
+    // Display user-friendly notification
+    const notification = document.createElement('div');
+    notification.textContent = '✅ Thank you for subscribing! 🎉';
+    notification.style.cssText = 'position: fixed; top: 20px; right: 20px; background: linear-gradient(135deg, #10b981, #059669); color: white; padding: 1rem 1.5rem; border-radius: 1rem; box-shadow: 0 10px 25px rgba(0,0,0,0.2); z-index: 9999; animation: slideDown 0.3s ease;';
+    document.body.appendChild(notification);
+    
+    setTimeout(() => {
+        notification.remove();
+    }, 3000);
     
     closeNewsletterPopup();
 }
@@ -616,10 +626,10 @@ window.addEventListener('offline', () => {
 });
 
 // =========================================
-// Prevent console errors in production
+// Prevent console spam in production (keep errors for debugging)
 // =========================================
 if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
     console.log = () => {};
     console.warn = () => {};
-    console.error = () => {};
+    // Keep console.error for debugging production issues
 }
